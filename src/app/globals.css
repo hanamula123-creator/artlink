@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display), system-ui, sans-serif;
+
+  --color-dark: #111111;
+  --color-ivory: #F5F0EB;
+  --color-ivory-2: #E4DDD5;
+  --color-ink: #1A1A1A;
+  --color-muted: #6B6560;
+  --color-accent: #C9A97A;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F5F0EB] text-[#1A1A1A] antialiased;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
